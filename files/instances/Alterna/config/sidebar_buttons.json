@@ -1,0 +1,14 @@
+{
+	"sdm_market": {
+		"market": true
+	},
+	"sdmshoprework": {
+		"shop": true
+	},
+	"ftblibrary": {
+		"toggle.gamemode": true,
+		"toggle.rain": true,
+		"toggle.day": true,
+		"toggle.night": true
+	}
+}
